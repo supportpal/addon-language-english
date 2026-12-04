@@ -116,9 +116,7 @@ return array(
     "ticket_feedback"           => "Ticket Feedback",
     "feedback_fields_error"     => "There was a problem fetching the feedback fields.",
     "time_after_resolved"       => "Time After Resolved",
-    "time_after_resolved_desc"  => "The time after which a ticket is marked as resolved that the feedback form is sent to the user.",
     "expires_after"             => "Expires After",
-    "expires_after_desc"        => "The time after which a feedback form has expired can no longer answered. While we recommend setting 7 days, you may enter 0 in all the fields to set no expiry time.",
     "form_conditions"           => "Form Conditions",
     "form_conditions_desc"      => "Define the ticket conditions for which newly resolved tickets are checked to see if they fall under this form. If a resolved ticket fits multiple forms, it will be selected on the form priority, which can be modified by going to the list of forms and reordering.",
     "form_fields"               => "Form Fields",
@@ -148,7 +146,6 @@ return array(
     "macro"                     => "Macro|Macros",
     "macro_condition"           => "Macro Conditions",
     "macro_action"              => "Macro Actions",
-    "macro_action_desc"         => "Define actions that are performed out when a macro is carried out. Please ensure actions are valid for the department the ticket is in or else they will be ignored.",
 
     "from"                      => "From",
     "to"                        => "To",
@@ -172,7 +169,6 @@ return array(
     // Schedule
     "schedule"                  => "Schedule|Schedules",
     "business_hour"             => "Business Hours",
-    "business_hour_desc"        => "Business Hours indicate the times that the staff are available to answer queries for the schedule. The hours are taking into consideration when calculating ticket due times.",
 
     // Holidays
     "holiday"                   => "Holiday|Holidays",
@@ -357,7 +353,6 @@ return array(
     "not_registered_user"       => "Not a registered user. Email channel settings set to only import emails from registered users.",
     "display_name"              => "Email Display Name",
     "display_name_desc"         => "Optional, only set to override the display name used on outgoing emails from this department, leave blank otherwise.",
-    "display_name_options"      => "The following Twig variables may be used:<br >{{ brand.name }} - Brand name<br />{{ department.name }} - Department Name<br />{{ department.frontend_name }} - Shows the parent department name, if ticket belongs to a sub-department.<br />{{ operator.formatted_name }} - Operator Name<br /><em>The operator name won't always be available, so wrap it in a 'not empty' conditional i.e. {% if operator is not empty %}{{ operator.formatted_name }}{% endif %}</em>",
     "attachment_rejected"       => "Attachment Rejected",
     "enable_subaddresses"       => "Enable Sub-addresses",
     "enable_subaddresses_desc"  => "Toggle to enable using email sub-addressing for all departments. This will create a unique sub-address for each ticket that is set as the Reply-To address on all outgoing email. Your mail server must be able to handle sub-addressing, additional steps may be required if you are using email piping to ensure emails to these addresses are forwarded correctly. Enabling this will allow you to remove the ticket number from the subject of email templates.",
@@ -426,7 +421,6 @@ return array(
     "department_email"          => "Department Email",
     "select_a_department_email" => "Select a department email...",
     "record_public_desc"        => "Toggle to only let the :record be accessible by yourself.",
-    "record_group_desc"         => "If you wish to make the :record visible to only certain operator groups. Leave blank to make visible to all operators.",
 
     /*
      * 2.4.0
@@ -435,13 +429,10 @@ return array(
     "macro_order_drag"          => "Drag the rows to change the order of the macros.",
     "macro_order_processed"     => ":type macros are processed in the order they appear.",
     "macro_type"                => "Macro Type",
-    "macro_type_desc"           => "There are three types of macros available. Manual macros can only be ran from the ticket view or grid, automatic macros run on unresolved tickets every hour, and hook macros run on specified ticket events. Automatic and hook macros can also be set to only run within specific schedules. Any hook macro actions won't trigger other hook macros to avoid the risk of loops.",
     "macro_run_at_most"         => "Run At Most",
     "macro_run_times"           => "times", // As in '5 times'
     "macro_run_at_most_desc"    => "Limit how many times an automatic macro can run on a single ticket, leave blank to let it run an unlimited number of times.",
     "macro_events_desc"         => "Select one or more events that the macro should run on. The conditions set below will be checked before the macro runs.",
-    "macro_schedules_desc"      => "By default the macro will run 24/7, but you can select one or more help desk schedules so the macro is only active during those times.",
-    "macro_condition_desc"      => "Define the conditions for which tickets this macro will be available to. By default, with no conditions, it will apply to all tickets. At least one condition must be defined for automatic macros.",
     "add_remove_headers"        => "Add/Remove Headers",
     "webhook_merge_fields"      => "Merge fields can be used in the URL and content field, <a href=\"https://docs.supportpal.com/current/Merge+Fields\">learn more</a>.",
     "webhook_ticket_required"   => "A ticket must exist for this functionality to work.",
@@ -627,5 +618,40 @@ return array(
      * 6.1.0
      */
     "change_user"               => "Change User",
+
+    /*
+     * 6.2.0
+     */
+    "macro_action_desc"         => "Define actions that are performed when a macro is carried out. Please ensure actions are valid for the department the ticket is in or else they will be ignored.",
+    "macro_type_desc"           => "There are three types of macros available. Manual macros can only be run from the ticket view or grid, automatic macros run on unresolved tickets every hour, and hook macros run on specified ticket events. Automatic and hook macros can also be set to only run during or outside of specific schedules. Any hook macro actions won't trigger other hook macros to avoid the risk of loops.",
+    "macro_condition_desc"      => "Define the conditions for the tickets this macro will be available to. By default, with no conditions, it will apply to all tickets. At least one condition must be defined for automatic macros.",
+    "macro_schedule_mode"       => "Active",
+    "macro_schedule_mode_always" => "Always",
+    "macro_schedule_mode_always_desc" => "Runs at all times, including holidays.",
+    "macro_schedule_mode_during" => "During Schedules",
+    "macro_schedule_mode_during_desc" => "Runs only during the business hours of at least one selected schedule, except on holidays.",
+    "macro_schedule_mode_outside" => "Outside Schedules",
+    "macro_schedule_mode_outside_desc" => "Runs only outside the business hours of every selected schedule, including holidays.",
+    "business_hour_desc"        => "Business Hours indicate the times that staff are available to answer queries for this schedule. They are taken into consideration when calculating ticket due times, and can also be used to control when automatic and hook macros run.",
+    "edit_recipients"           => "Edit Recipients",
+    "edit_recipients_subject"   => "Edit Recipients & Subject",
+    "track_ticket_desc"         => "Enter the details from your ticket email and we'll send you a link to view it.",
+    "track_send_link"           => "Email Me a Link",
+    "track_sent"                => "Check your inbox",
+    "track_sent_desc"           => "We've sent a link to :email, open it to view ticket :number.",
+    "track_link_expires"        => "The link expires at :date. Check your spam folder if it hasn't arrived.",
+    "track_resend"              => "Resend Link",
+    "track_resend_wait"         => "You can request another link in :time.",
+    "track_change_details"      => "Use a different email or ticket number",
+    "track_expired"             => "This link has expired",
+    "track_expired_desc"        => "Request a new link and we'll email it to :email for ticket :number.",
+    "track_request_link"        => "Send Me a New Link",
+    "restrict_ticket_replies"   => "Restrict Ticket Replies",
+    "restrict_ticket_replies_desc" => "Only accept email replies to an existing ticket from the ticket user, CC addresses, organisation managers and operators with access to the ticket. Emails from anyone else open a new ticket instead. If disabled, replies from any email address are accepted, and the sender and anyone they copied in are added to the ticket CC, allowing them to view the ticket and be notified about future replies.",
+    "expires_after_desc"        => "The time after which a feedback form has expired and can no longer be answered. While we recommend setting 7 days, you may enter 0 in all the fields to set no expiry time.",
+    "display_name_options"      => "The following Twig variables may be used:<br />{{ brand.name }} - Brand name<br />{{ department.name }} - Department Name<br />{{ department.frontend_name }} - Shows the parent department name, if ticket belongs to a sub-department.<br />{{ operator.formatted_name }} - Operator Name<br /><em>The operator name won't always be available, so wrap it in a 'not empty' conditional i.e. {% if operator is not empty %}{{ operator.formatted_name }}{% endif %}</em>",
+    "time_after_resolved_desc"  => "The time after a ticket is marked as resolved before the feedback form is sent to the user.",
+    "record_group_desc"         => "Select operator groups to make the :record visible to only those groups. Leave blank to make it visible to all operators.",
+    "all_tickets"               => "All Tickets",
 
 );

@@ -11,7 +11,6 @@ return array(
     "install_type"              => "Installation Type",
     "install"                   => "Fresh Install",
     "upgrade"                   => "Upgrade Existing Installation",
-    "support"                   => "The license code used for this installation does not have a valid support &amp; upgrades subscription, and as such, it is not eligible to install this version of SupportPal. Please <a href='https://www.supportpal.com/manage/cart.php?gid=addons' target='_blank'>renew</a> your support &amp; updates subscription or revert your installation files.",
 
     // Upgrade
     "successfully_updated"      => "Congratulations, SupportPal has been successfully upgraded.",
@@ -80,7 +79,6 @@ return array(
     "permission_denied"         => "Permission Denied",
     "writable"                  => "Writable",
     "help_php_version"          => "For assistance installing a new version of PHP please contact your hosting provider or server administrator.",
-    "help_php_extensions"       => "PHP extensions differ depending on your server, your host and other system variable. For assistance installing missing extensions, please contact your hosting provider or server administrator.",
     "help_php_settings"         => "For additional assistance, please read <a target=\"_blank\" href=\"https://docs.supportpal.com/current/System+Requirements#PHPSettings\">PHP Settings Help</a>.",
     "disabled_functions"        => "Disabled Functions",
 
@@ -156,7 +154,6 @@ return array(
     "suggest_run_upgrade"       => "An upgrade is already in progress. Please run app:upgrade instead.",
     "failed_to_download"        => "Failed to download file: :message",
     "backup_failed_abort"       => "Backup failed. Aborting update.",
-    "command_failed"            => "Command :command, failed with output: :message.",
     "already_latest_version"    => "You are already running the latest version (:version).",
     "update_not_supported"      => "Automatic update to latest version (:version) is not supported.",
     "current_and_new_version"   => "You have version :current_version. Latest version available is :new_version.",
@@ -191,7 +188,6 @@ return array(
      * 5.0.0
      */
     "mysql_client_version"      => "Client Version >= :min",
-    "post_install"              => "For the system to function properly, a cron job must be set-up. Please read our <a href='https://docs.supportpal.com/current/Administration'>documentation</a> for details on this and other recommend actions to improve functionality and security.",
     "help_allowed_methods"      => "Your web server must permit all of the below HTTP methods. Please check our <a href='https://docs.supportpal.com/current/System+Requirements#WebServer' target='_blank'>New Installation</a> documentation for more information.",
 
     /*
@@ -215,5 +211,14 @@ return array(
      */
     "freetype_support"          => "FreeType Support",
     "upgrade_in_progress"       => "A system upgrade is in progress. The help desk will be unavailable until an administrator completes the upgrade. Please try again later.",
+
+    /*
+     * 6.2.0
+     */
+    "login_to_upgrade"          => "A system upgrade is pending. Administrators should log in to the operator panel to complete the upgrade.",
+    "help_php_extensions"       => "PHP extensions differ depending on your server, your host and other system variables. For assistance installing missing extensions, please contact your hosting provider or server administrator.",
+    "command_failed"            => "Command :command failed with output: :message.",
+    "support"                   => "The license code used for this installation does not have a valid support &amp; updates subscription, and as such, it is not eligible to install this version of SupportPal. Please <a href='https://www.supportpal.com/manage/cart.php?gid=addons' target='_blank'>renew</a> your support &amp; updates subscription or revert your installation files.",
+    "post_install"              => "For the system to function properly, a cron job must be set up. Please read our <a href='https://docs.supportpal.com/current/Administration'>documentation</a> for details on this and other recommended actions to improve functionality and security.",
 
 );

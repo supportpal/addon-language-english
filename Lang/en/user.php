@@ -23,9 +23,7 @@ return array(
     "transfer_ownership_desc"       => "As the current owner of the organisation, you cannot be removed as a manager and only you can delete the organisation. You may transfer the ownership of the organisation to someone else, be aware that this action cannot be reversed.",
     "transfer_ownership_operator"   => "Only the owner can delete the organisation and cannot be removed from it. Use this option to change the ownership to another user in the organisation.",
     "start_typing_name"             => "Start typing a name...",
-    "organisation_desc"             => "Each organisation can have <strong>managers</strong>, who can manage users and read and reply to other's tickets, and <strong>users</strong>, who can open tickets, but can't read or reply to other's tickets.",
     "organisation_operator_desc"    => "Add existing users to this organisation by clicking \"Add User\" and searching for their name, note that adding a user will remove any links they have with another organisation.",
-    "organisation_user_desc"        => "<strong>Manager</strong> - Can manage other users and view &amp; reply to other user's tickets.<br /><strong>User</strong> - Can only open tickets on behalf of organisation and reply to own tickets.",
     "send_password_reset"           => "Send Password Reset Link",
 
     "profile"                       => "Profile",
@@ -78,7 +76,6 @@ return array(
     "ldap_operator_desc"            => "Search for an existing operator, or create a new one.",
     "ldap_server_desc"              => "The server hostname. Alternatively, you can specify the full LDAP URI. For example: ldaps://ldap.server:1234/ will connect via SSL to the port 1234.",
     "ldap_username"                 => "LDAP Username",
-    "ldap_username_desc"            => "The username that the operator will use to login to the helpdesk (their LDAP username.)",
     "ldap_rdn"                      => "LDAP RDN or DN",
     "ldap_rdn_desc"                 => "The distinguished name for the LDAP username, for example: cn=Sample User,ou=people,dc=example,dc=com",
     "ldap_details"                  => "LDAP Details",
@@ -204,7 +201,6 @@ return array(
     "organisation_access_level"     => "Organisation Access Level",
     "organisation_notifications"    => "Organisation Notifications",
     "organisation_users"            => "Organisation Users",
-    "organisation_users_ticket"     => "Above is a list of your organisation's managers that will be also emailed updates about this ticket.",
 
     /*
      * 2.1.1
@@ -289,7 +285,6 @@ return array(
     /*
      * 3.4.0
      */
-    "two_fa_verify_desc"            => "Download and install one of the following applications and scan the QR code or enter the secret key. This will set up your account on your device, you will then be able to view the account and it will generate a 6 digit code that you must enter to verify and complete the set up. Please ensure to click verify before the code expires. Your server time will need to be in sync with an NTP server to function properly.",
     "two_fa_successfully_enabled"   => "Two-factor authentication (2FA) has been successfully enabled.",
 
     /*
@@ -312,7 +307,6 @@ return array(
      * 4.0.0
      */
     "verify_phone_number"           => "Verify Phone Number",
-    "verify_phone_method"           => "Select the method you wish to verify your phone number.",
     "verify_phone_code_sent"        => "A verification code has been sent to your phone number, please enter this code below.",
     "verify_phone_code_send_error"  => "An error occurred while sending the verification code. Please try again later.",
     "verify_phone_code_error"       => "Code could not be verified.",
@@ -349,7 +343,6 @@ return array(
     "mark_as_verified"              => "Mark as Verified",
     "password_reset_already"        => "You have already verified ownership of this email address, you may proceed to login.",
     "verification_email_resent"     => "A new verification email has been sent and should arrive in a few minutes.",
-    "verified_set_password_desc"    => "Thank you for verifying ownership of your email, please enter a password below to finish your account set up.",
     "thank_you_for_verifying_email" => "Thank you for verifying ownership of your email address.",
     "organisation_domain_desc"      => "Enter each domain owned by the organisation. Users who register with an email address which belongs to one of those domains will be automatically added to the organisation. We recommend to verify the user is genuinely part of the organisation if they have not verified ownership of their email address.",
     "resend_verification_email"     => "Resend Verification Email",
@@ -417,4 +410,28 @@ return array(
     "ldap_server"                   => "LDAP Server|LDAP Servers",
     "ldap_server_hostname"          => "Hostname",
     "ldap_server_name_desc"         => "A friendly name to identify this LDAP server.",
+
+    /*
+     * 6.2.0
+     */
+    "organisation_desc"             => "Each organisation can have <strong>managers</strong>, who can manage users and read and reply to others' tickets, and <strong>users</strong>, who can open tickets, but can't read or reply to others' tickets.",
+    "organisation_user_desc"        => "<strong>Manager</strong> - Can manage other users and view &amp; reply to other users' tickets.<br /><strong>User</strong> - Can only open tickets on behalf of organisation and reply to own tickets.",
+    "organisation_users_ticket"     => "Above is a list of your organisation's managers that will also be emailed updates about this ticket.",
+    "ldap_username_desc"            => "The username that the operator will use to log in to the help desk (their LDAP username).",
+    "two_fa_verify_desc"            => "Download and install one of the following applications and scan the QR code or enter the secret key. This will set up your account on your device, you will then be able to view the account and it will generate a 6-digit code that you must enter to verify and complete the setup. Please ensure to click verify before the code expires. Your server time will need to be in sync with an NTP server to function properly.",
+    "verify_phone_method"           => "Select the method you wish to use to verify your phone number.",
+    "verified_set_password_desc"    => "Thank you for verifying ownership of your email, please enter a password below to finish your account setup.",
+
+    "implied_by"                    => "Implied via :permissions",
+    "effective_permissions"         => "Effective Permissions",
+    "granted_count"                 => ":count of :total granted",
+    "implied_count"                 => ":count implied",
+    "filter_all"                    => "All",
+    "filter_granted"                => "Granted",
+    "filter_implied"                => "Implied",
+    "find_permission"               => "Find a permission",
+    "implied_confirm_title"         => "Enable :permission?",
+    "implied_confirm_desc"          => "This permission depends on others. Enabling it will also enable:",
+    "implied_confirm_locked"        => "These will be locked while :permission is enabled.",
+    "implied_confirm_button"        => "Enable :count permissions",
 );

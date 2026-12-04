@@ -69,7 +69,6 @@ return array(
     "default_email_addr"        => "Default Email Address",
     "default_email_addr_desc"   => "The email that will be used in the sender field in most emails sent by the system.",
     "include_operator_name"     => "Include Operator Name",
-    "include_operator_name_desc" => "Include the operators name in the email 'From' field for ticket reply emails. For example: From: Joe Bloggs (YourCompany Support)",
     "include_dept_name"         => "Include Department Name",
     "include_dept_name_desc"    => "Include the department name in the 'From' field of any ticket related emails. Note that this will typically create a new email thread if a given ticket changes departments.",
     "global_email_header"       => "Global Email Header",
@@ -177,7 +176,6 @@ return array(
     "operator_desc"             => "Other members of staff can be added as operators here, along with managing which departments they are assigned to.",
     "ticket_desc"               => "The ticket grid contains a collection of all tickets relevant to you.",
     "ticket_toolbar"            => "Tool Bar",
-    "ticket_desc3"              => "Bulk actions can be performed on tickets using the ticket tool bar.",
     "tour_complete"             => "Tour Complete!",
     "tour_complete_desc"        => "Thank you for using SupportPal.<br /><br />We now recommend that you follow the getting started guide below to configure your help desk.",
 
@@ -186,7 +184,6 @@ return array(
     "expiry"                    => "Expiry",
     "expired"                   => "Expired",
     "expiry_time"               => "Expiry Time",
-    "expiry_time_desc"          => "The time when the ban will expire, if a date is not set or in the past, it will automatically set to 24 hours from now.",
     "permanent"                 => "Permanent",
 
     // Languages
@@ -215,7 +212,6 @@ return array(
     "debug"                     => "Debug",
     "debug_mode"                => "Debug Mode",
     "pretty_urls"               => "Pretty URLs",
-    "pretty_urls_desc"          => "Enabling will remove index.php from URLs, only enable if you are able to access the operator panel without index.php. Disable if you do not have mod_rewrite installed, .htaccess files are not allowed or haven't converted the Apache .htaccess rewrite rules to work with your alternative web server.",
 
     /*
      * 2.0.2
@@ -323,7 +319,6 @@ return array(
     "favicon_desc"              => "The favicon image appears in the address bar and is used to identify your website. For the best results, ensure the icon contains a range of sizes from 32x32px to 310x310px, is square and ICO/PNG format.",
     "view_original"             => "View Original",
     "download_original"         => "Download Original",
-    "consume_all"               => "Optionally enter a department email address  with \"Consume All\" enabled.",
     "reprocess_email"           => "Reprocess Email",
     "reprocess_email_desc"      => "We recommend to review what originally blocked the email and make any necessary changes before attempting to reprocess.",
     "email_blocked_desc"        => "The email failed to send several times, it must now be manually sent.",
@@ -336,10 +331,8 @@ return array(
     "export_data"               => "Export Data",
     "export_data_desc"          => "Generate a downloadable export of data belonging to this user.",
     "export_data_select"        => "Please select what data you would like to export.",
-    "export_data_scheduled"     => "The export is currently being generated, this may take some time. We will e-mail you when it's available to download.",
     "database"                  => "Database",
     "database_desc"             => "The following items are stored in the database.",
-    "prune_users"               => "Inactive user records can be automatically pruned. A user is considered inactive if they have not logged in or have any other activity for a given amount of time.",
     "prune_tickets"             => "Inactive tickets can be automatically pruned. A ticket is considered inactive if it is resolved and has not had any activity for a given amount of time.",
     "prune_organisations"       => "Inactive organisations can be automatically pruned. An organisation is considered inactive if it has no users linked with it and has not had any activity for a given amount of time.",
     "prune_export"              => "User data exports are stored on the file system but may take up room, you can prune export files generated before a certain date.",
@@ -383,7 +376,6 @@ return array(
     /*
      * 3.0.0
      */
-    "upload_unknown_error"      => "The file(s) could not uploaded due to a server-side error.",
     "insert_image"              => "Insert Image",
     "quote"                     => "Quote",
     "code"                      => "Code",
@@ -439,9 +431,7 @@ return array(
     "back_to_website"           => "Back to website",
     "template"                  => "Template",
     "how_can_we_help"           => "How can we help you today?",
-    "ticket_desc2"              => "The ticket grid can be ordered adjusted to your preference and filtered as needed.",
     "zip_extension_required"    => "The Zip PHP extension is not installed. Please install it and try again.",
-    "zip_file_not_downloaded"   => "The zip file could not download. Verify that you are able to access: :url",
 
     /*
      * 3.3.0
@@ -492,7 +482,6 @@ return array(
     "about_to_update_to"        => "You are about to update to version <strong>:version</strong>. A full system backup will be taken automatically prior to the update.",
     "waiting_for_update_start"  => "Waiting for the update to start... This may take a few minutes.",
     "binary_paths"              => "Binary Paths",
-    "binary_paths_desc"         => "The PATH environment variable is used to find required binaries. If one or more binary cannot be found, you can specify the full path for each binary file.",
     "cron_makesure"             => "For assistance registering the cron job, please see <a target='_blank' href='https://docs.supportpal.com/current/Configuring+the+Cron'>Cron Job Help</a>.",
     "cron_must_run_for_update"  => "The cron job must be running to use this function.",
     "support_expired"           => "The support and updates on your license have expired.",
@@ -514,7 +503,6 @@ return array(
     "addons_marketplace"        => "Marketplace",
     "addons_missing_valid_artifact" => "Add-on does not have a valid archive.",
     "checksum_not_matched"      => "The downloaded file failed checksum verification.",
-    "invalid_archive_format"    => "Artifact should not include other directories other than the add-on.",
     "downloading_version"       => "Downloading add-on version :version to :path...",
     "extracting_addon"          => "Extracting add-on files...",
     "activating_addon"          => "Activating add-on...",
@@ -561,7 +549,6 @@ return array(
     "redirection_rule_error"    => "Server redirection rules must remove /index.php from path. Otherwise attackers can potentially access your files.",
     "cron_check"                => "Cron",
     "cron_check_error"          => "The cron is not running.",
-    "cron_check_warning"        => "The following tasks: (:tasks) has not been ran within their expected interval.",
     "database_check"            => "Database Connection",
     "disk_usage_check"          => "Free Disk Space",
     "email_queue_check"         => "Outbound Email Queue",
@@ -630,7 +617,6 @@ return array(
     /*
      * 5.1.0
      */
-    "email_attempt_at_desc"     => "The email failed to send. Retrying again :time.", // :time example, "in 5 mins"
     "websockets_connection"     => "Web Sockets Connection",
     "websockets_not_running"    => "Unable to connect to web socket server.",
     "search_driver_check"       => "Search Driver",
@@ -641,7 +627,6 @@ return array(
      */
     "temporary_path"            => "Temporary Path",
     "temporary_path_desc"       => "The temporary path is used to store files during the update. The system temporary path is used by default. The path must have at least 3GB of free space.",
-    "background_jobs_desc"      => "Below are a list of background jobs that have failed recently.",
     "failed_jobs"               => "Failed Jobs",
     "horizon_dashboard"         => "Horizon Dashboard",
     "job"                       => "Job|Jobs",
@@ -830,7 +815,6 @@ return array(
     /*
      * 6.0.2
      */
-    "simpleauth_key_desc"       => "The key for our single sign on option.",
 
     /*
      * 6.1.0
@@ -841,7 +825,32 @@ return array(
     "token_generate_after_create" => "The token will be generated when the API token is saved.",
     "change_token"              => "Changing the token will break any integrations using the previous token.",
     "simpleauth_key_generate"   => "Generate Key",
-    "change_simpleauth_key"     => "Changing the key will break any single sign on integrations using the previous key.",
     "view_matched_rule"         => "View matched rule",
+
+    /*
+     * 6.2.0
+     */
+    "shortcut_next_context_panel" => "Open next panel in context sidebar",
+    "shortcut_previous_context_panel" => "Open previous panel in context sidebar",
+    "shortcut_toggle_context_sidebar" => "Toggle the context sidebar",
+    "email_download_check_error" => "Repeatedly failed to connect to the following email addresses: :addresses. Open the department settings and use \":validate\" to check the credentials.",
+    "upload_rate_limited"       => "You have uploaded too many images, please try again later.",
+    "upload_files_rate_limited" => "You have uploaded too many files, please try again later.",
+    "include_operator_name_desc" => "Include the operator's name in the email 'From' field for ticket reply emails. For example: From: Joe Bloggs (YourCompany Support)",
+    "expiry_time_desc"          => "The time when the ban will expire. If a date is not set or in the past, it will automatically be set to 24 hours from now.",
+    "consume_all"               => "Optionally enter a department email address with \"Consume All\" enabled.",
+    "prune_users"               => "Inactive user records can be automatically pruned. A user is considered inactive if they have not logged in or had any other activity for a given amount of time.",
+    "upload_unknown_error"      => "The file(s) could not be uploaded due to a server-side error.",
+    "ticket_desc2"              => "The ticket grid can be ordered, adjusted to your preference and filtered as needed.",
+    "binary_paths_desc"         => "The PATH environment variable is used to find required binaries. If one or more binaries cannot be found, you can specify the full path for each binary file.",
+    "cron_check_warning"        => "The following tasks: (:tasks) have not been run within their expected interval.",
+    "background_jobs_desc"      => "Below is a list of background jobs that have failed recently.",
+    "ticket_desc3"              => "Bulk actions can be performed on tickets using the ticket toolbar.",
+    "export_data_scheduled"     => "The export is currently being generated, this may take some time. We will email you when it's available to download.",
+    "simpleauth_key_desc"       => "The key for our single sign-on option.",
+    "change_simpleauth_key"     => "Changing the key will break any single sign-on integrations using the previous key.",
+    "pretty_urls_desc"          => "Enabling will remove index.php from URLs, only enable if you are able to access the operator panel without index.php. Disable if you do not have mod_rewrite installed, .htaccess files are not allowed or you haven't converted the Apache .htaccess rewrite rules to work with your alternative web server.",
+    "email_attempt_at_desc"     => "The email failed to send. Retrying :time.", // :time example, "in 5 mins"
+    "saved_credentials_mismatch" => "The saved credentials can only be used with the saved host and username. Please enter the password, or get a new access token, to validate a different server.",
 
 );

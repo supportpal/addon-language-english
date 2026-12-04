@@ -117,12 +117,6 @@ return array(
         "string"  => "The :attribute must be greater than :value characters.",
         "array"   => "The :attribute must have more than :value items.",
     ),
-    "gte"                       => array(
-        "numeric" => "The :attribute must be greater than or equal :value.",
-        "file"    => "The :attribute must be greater than or equal :value kilobytes.",
-        "string"  => "The :attribute must be greater than or equal :value characters.",
-        "array"   => "The :attribute must have :value items or more.",
-    ),
     "in_array"                  => "The :attribute field does not exist in :other.",
     "ipv4"                      => "The :attribute must be a valid IPv4 address.",
     "ipv6"                      => "The :attribute must be a valid IPv6 address.",
@@ -132,12 +126,6 @@ return array(
         "file"    => "The :attribute must be less than :value kilobytes.",
         "string"  => "The :attribute must be less than :value characters.",
         "array"   => "The :attribute must have less than :value items.",
-    ),
-    "lte"                       => array(
-        "numeric" => "The :attribute must be less than or equal :value.",
-        "file"    => "The :attribute must be less than or equal :value kilobytes.",
-        "string"  => "The :attribute must be less than or equal :value characters.",
-        "array"   => "The :attribute must not have more than :value items.",
     ),
     "mimetypes"                 => "The :attribute must be a file of type: :values.",
     "not_regex"                 => "The :attribute format is invalid.",
@@ -184,6 +172,22 @@ return array(
      * 6.1.0
      */
     'uuid'                      => 'The :attribute field must be a valid UUID.',
+
+    /*
+     * 6.2.0
+     */
+    "gte"                       => array(
+        "numeric" => "The :attribute must be greater than or equal to :value.",
+        "file"    => "The :attribute must be greater than or equal to :value kilobytes.",
+        "string"  => "The :attribute must be greater than or equal to :value characters.",
+        "array"   => "The :attribute must have :value items or more.",
+    ),
+    "lte"                       => array(
+        "numeric" => "The :attribute must be less than or equal to :value.",
+        "file"    => "The :attribute must be less than or equal to :value kilobytes.",
+        "string"  => "The :attribute must be less than or equal to :value characters.",
+        "array"   => "The :attribute must not have more than :value items.",
+    ),
 
     /*
     |--------------------------------------------------------------------------
